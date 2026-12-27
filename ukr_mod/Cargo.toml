@@ -1,0 +1,16 @@
+[package]
+name = "gta6_ukr"
+version = "0.1.0"
+edition = "2024"
+description = "VODKA / LarpMoreBetter mod that replaces GTA VI (Xbox Series 1.0.2.1) English language with Ukrainian (LTR)"
+
+[lib]
+name = "gta6_ukr"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

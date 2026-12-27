@@ -1,0 +1,16 @@
+# Secrets & local environment
+.env
+.env.*
+
+# Rust build artifacts
+ukr_mod/target/
+
+# Python caches & logs
+__pycache__/
+*.py[cod]
+*.log
+
+# Large local game/patch dumps & caches
+*.elf
+tools/cache/
+*.tsv
