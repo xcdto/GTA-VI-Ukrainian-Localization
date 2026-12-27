@@ -61,6 +61,7 @@ This project uses auxiliary resources, tooling concepts, and reference code from
 
 - **[Tetn5/GTA6-Arabic](https://github.com/Tetn5/GTA6-Arabic)** — Reference DLL hook and `LAR1` localization pack architecture (`vodka_mod`)
 - **[brisoleg/GTA-VI-PS5-Ukrainian-Patch](https://github.com/brisoleg/GTA-VI-PS5-Ukrainian-Patch)** — Auxiliary Ukrainian localization resources and string base
+- **[psviethoa/gta6-text-lang](https://github.com/psviethoa/gta6-text-lang)** (dump credit: CyberLeek) — Multi-language GTA VI (Xbox 1.0.2.1) text dump reference used for string mapping and translation scripts
 
 > **License / Legal Notice:** Neither upstream repository explicitly includes a standard open-source `LICENSE` file at the time of packaging. All rights to third-party code and assets remain with their respective authors. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for details. No copyrighted game files are distributed in this repository.
 
@@ -127,5 +128,6 @@ cargo build --release
 
 - **[Tetn5/GTA6-Arabic](https://github.com/Tetn5/GTA6-Arabic)** — референсна архітектура DLL-хуку та формату паків `LAR1` (`vodka_mod`)
 - **[brisoleg/GTA-VI-PS5-Ukrainian-Patch](https://github.com/brisoleg/GTA-VI-PS5-Ukrainian-Patch)** — допоміжні ресурси та база українського перекладу
+- **[psviethoa/gta6-text-lang](https://github.com/psviethoa/gta6-text-lang)** (кредит дампу: CyberLeek) — багатомовний дамп текстів GTA VI (Xbox 1.0.2.1), використаний як база рядків для скриптів перекладу та зіставлення хешів
 
 > **Ліцензія / Правова примітка:** На момент пакування жоден із зазначених вище сторонніх репозиторіїв не містив явного файлу відкритої ліцензії (`LICENSE`). Усі права на сторонній код і матеріали залишаються за їхніми авторами. Детальніше див. у [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Цей репозиторій не містить захищених авторським правом файлів самої гри.
